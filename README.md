@@ -144,4 +144,4 @@ The services will be available at:
 
 ## License
 
-Licensed under the [GNU General Public License v3.0](LICENSE).
+Fullstack Hosting Platform Starter is free software under the [GNU GPL-3.0](LICENSE).
